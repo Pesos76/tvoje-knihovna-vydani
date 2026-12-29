@@ -1,5 +1,9 @@
 # Tvoje knihovna
 
+## [⬇ Stáhnout instalátor](https://github.com/Pesos76/tvoje-knihovna-vydani/releases/latest/download/TvojeKnihovna-Instalator-Windows.zip)
+
+**Stažený ZIP celý rozbal a spusť Instalovat-knihovnu.exe.**
+
 Instalační a aktualizační balíčky pro Windows. Knihy ani osobní data nejsou součástí.
 
 V [nejnovějším vydání](https://github.com/Pesos76/tvoje-knihovna-vydani/releases/latest) stáhni **TvojeKnihovna-Instalator-Windows.zip**, celý rozbal a spusť **Instalovat-knihovnu.exe**. Návod je v CTI-ME.txt. Instalace funguje offline.
@@ -12,6 +16,6 @@ Před převodem si ponech kopii celé původní knihovny a zavři její pomocní
 
 Od 2.0.2 lze další řádná vydání vyhledat přes **Menu → Zkontrolovat aktualizace**. Novější verzi program nejprve nabídne. Při výměně zachová knihy a osobní data a ponechá zálohu předchozího programu.
 
-**TvojeKnihovna-Windows.zip** je balíček pro aktualizátor; ručně jej do knihovny nerozbaluj. **SHA256SUMS.txt** obsahuje kontrolní součty aktuálních ZIPů. Případné soubory označené ARCHIV jsou předchozí revize; pro instalaci použij vždy přesně **TvojeKnihovna-Instalator-Windows.zip**.
+**TvojeKnihovna-Windows.zip** je balíček pro aktualizátor; ručně jej do knihovny nerozbaluj. **SHA256SUMS.txt** obsahuje kontrolní součty aktuálních ZIPů. Předchozí revize najdeš v [samostatném archivu](https://github.com/Pesos76/tvoje-knihovna-vydani/releases/tag/archiv-v2.0.3-instalator-r2).
 
 Velmi dlouhé cesty zatím mohou narazit na limit Windows; zvol krátkou cestu. Čtečky a LibreOfficePortable nejsou přibalené; tvorba fulltextového rejstříku nadále vyžaduje příslušné volitelné nástroje.
