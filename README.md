@@ -19,3 +19,10 @@ Od 2.0.2 lze další řádná vydání vyhledat přes **Menu → Zkontrolovat ak
 **TvojeKnihovna-Windows.zip** je balíček pro aktualizátor; ručně jej do knihovny nerozbaluj. **SHA256SUMS.txt** obsahuje kontrolní součty aktuálních ZIPů. Předchozí revize najdeš v [samostatném archivu](https://github.com/Pesos76/tvoje-knihovna-vydani/releases/tag/archiv-v2.0.3-instalator-r2).
 
 Velmi dlouhé cesty zatím mohou narazit na limit Windows; zvol krátkou cestu. Čtečky a LibreOfficePortable nejsou přibalené; tvorba fulltextového rejstříku nadále vyžaduje příslušné volitelné nástroje.
+## Licenční podmínky
+
+Program Tvoje knihovna je poskytován zdarma pro osobní, nekomerční použití a testování.
+
+Podrobnosti jsou uvedeny v souboru [Licenční podmínky](LICENSE.txt).
+
+Copyright © 2026 Pesos76. Všechna práva vyhrazena.
