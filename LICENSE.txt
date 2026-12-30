@@ -1,0 +1,46 @@
+Tvoje knihovna – licenční podmínky
+
+Copyright © 2026 Pesos76. Všechna práva vyhrazena.
+
+1. Povolené použití
+
+Program Tvoje knihovna je poskytován bezplatně pro osobní, nekomerční použití a testování. Uživatel jej smí instalovat a používat na počítačích, které užívá, a vytvářet záložní kopie pro vlastní potřebu.
+
+Nezměněný program je dovoleno bezplatně předat jiné osobě k jejímu osobnímu, nekomerčnímu použití; tyto podmínky se předávají s ním.
+
+2. Omezení
+
+Bez předchozího písemného souhlasu autora není dovoleno:
+
+- šířit upravené verze programu nebo zpřístupňovat program prostřednictvím neoficiálních veřejných distribučních kanálů,
+- program prodávat nebo komerčně využívat,
+- vydávat program nebo jeho části za vlastní dílo,
+- odstraňovat označení původu programu a licenční informace.
+
+Sdílení odkazu na oficiální distribuční stránku programu je povoleno.
+
+Zákonná oprávnění uživatele počítačového programu zůstávají nedotčena.
+
+3. Odpovědnost
+
+Program je poskytován ve stávajícím stavu, bez záruky bezchybného fungování.
+
+Uživatel by měl pravidelně zálohovat své soubory, zejména před aktualizací nebo převodem na novější verzi.
+
+Odpovědnost za případnou škodu je omezena v rozsahu dovoleném platnými právními předpisy.
+
+4. Aktualizace a podpora
+
+Poskytování aktualizací a technické podpory je dobrovolné. Na jejich poskytování nevzniká automatický nárok.
+
+5. Součásti třetích stran
+
+Na případné součásti třetích stran se vztahují jejich vlastní licenční podmínky.
+
+6. Platnost
+
+Pro každou verzi programu platí licenční podmínky přiložené k této verzi.
+
+Oficiální distribuce:
+
+https://github.com/Pesos76/tvoje-knihovna-vydani
