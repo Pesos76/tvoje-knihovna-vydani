@@ -10,7 +10,7 @@ V [nejnovějším vydání](https://github.com/Pesos76/tvoje-knihovna-vydani/rel
 
 Windows 10/11, .NET Framework 4.5 nebo novější. Bez potřeby Gitu a PowerShellu.
 
-Stejný instalátor založí novou prázdnou knihovnu, převede původní úplná vydání **1.49 / 1.50 / 1.51** přímo na 2.0.3 a aktualizuje **2.0 a novější**. Stačí vybrat kořen knihovny; nabídka ukáže rozpoznanou i cílovou verzi.
+Stejný instalátor založí novou prázdnou knihovnu, převede původní úplná vydání **1.49 / 1.50 / 1.51** přímo na 2.0.4 a aktualizuje **2.0 a novější**. Stačí vybrat kořen knihovny; nabídka ukáže rozpoznanou i cílovou verzi.
 
 Před převodem si ponech kopii celé původní knihovny a zavři její pomocníky. Instalátor navíc zálohuje starý program, spouštěč a metadata včetně osobního čtení. Knihy se nemění. Upravené nebo neúplné staré programy, neznámé verze a vlastní spouštěče odmítne bez převodu; vyžadují individuální posouzení.
 
